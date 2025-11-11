@@ -1,0 +1,39 @@
+# Віртуальне середовище Python
+venv/
+env/
+ENV/
+
+# Кеш Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Файли середовища
+.env
+.env.local
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Системні файли
+.DS_Store
+Thumbs.db
+
+# Тестування та покриття
+.pytest_cache/
+.coverage
+htmlcov/
+*.cover
+
+# Логи
+*.log
+
+# Тимчасові файли
+*.tmp
+*.bak
